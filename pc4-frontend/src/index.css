@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;600;700&display=swap");
+
+:root {
+  --paper: #f6efe1;
+  --paper-raised: #fdf9f0;
+  --paper-alt: #ede2cb;
+  --ink: #2a2118;
+  --ink-soft: #6b5f4f;
+  --line: rgba(42, 33, 24, 0.14);
+
+  --rust: #bf4a2e;
+  --rust-dark: #9a3a22;
+  --rust-tint: rgba(191, 74, 46, 0.1);
+
+  --forest: #2f4b3c;
+  --forest-dark: #22362a;
+  --forest-tint: rgba(47, 75, 60, 0.1);
+
+  --gold: #c98a2b;
+  --gold-dark: #a06f1f;
+  --gold-tint: rgba(201, 138, 43, 0.14);
+
+  --sky: #3d5a75;
+  --sky-tint: rgba(61, 90, 117, 0.1);
+
+  --shadow-sm: 0 1px 2px rgba(42, 33, 24, 0.08);
+  --shadow-md: 0 8px 24px -8px rgba(42, 33, 24, 0.28);
+  --shadow-lg: 0 20px 45px -18px rgba(42, 33, 24, 0.35);
+
+  --radius-lg: 22px;
+  --radius-md: 14px;
+  --radius-sm: 9px;
+
+  --display: "Fraunces", "Iowan Old Style", serif;
+  --body: "Karla", "Helvetica Neue", sans-serif;
+
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse 900px 500px at 8% -10%, rgba(191, 74, 46, 0.1), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 100% 0%, rgba(47, 75, 60, 0.08), transparent 55%);
+  min-height: 100svh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2000;
+  opacity: 0.05;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: var(--body);
+}
+
+input, textarea, select {
+  font-family: var(--body);
+  font-size: 0.95rem;
+}
+
+#root {
+  min-height: 100svh;
+}
