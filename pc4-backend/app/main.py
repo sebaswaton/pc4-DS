@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api import auth, pets, ws_alerts
+from app.api import auth, pets, search, ws_alerts
 
 app = FastAPI(title="pc4-ds API", description="Mascotas perdidas, buscador por imagen y red de cuidadores")
 
@@ -15,6 +15,7 @@ app.add_middleware(
 
 app.include_router(auth.router)
 app.include_router(pets.router)
+app.include_router(search.router)
 app.include_router(ws_alerts.router)
 
 
