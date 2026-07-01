@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: pc4-postgres
+    environment:
+      POSTGRES_USER: pc4
+      POSTGRES_PASSWORD: pc4
+      POSTGRES_DB: pc4_ds
+    ports:
+      - "5433:5432"
+    volumes:
+      - pc4_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  pc4_postgres_data:

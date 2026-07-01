@@ -1,0 +1,16 @@
+# Python
+pc4-backend/.venv/
+pc4-backend/__pycache__/
+pc4-backend/**/__pycache__/
+pc4-backend/.env
+pc4-backend/.pytest_cache/
+
+# Node
+pc4-frontend/node_modules/
+pc4-frontend/dist/
+
+# OS
+.DS_Store
+
+# uploaded images
+pc4-backend/uploads/
